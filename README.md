@@ -4,6 +4,12 @@
 
 This repository presents the architecture, operating model and engineering evidence of an AI-based enterprise knowledge base built around retrieval-augmented generation (RAG). It is intended for recruiters, engineering managers and technical interviewers who want to understand the system design without accessing private source code, prompts, credentials, customer data or deployable binaries.
 
+## Demo
+
+[Watch the public-safe Knowledge Base walkthrough on YouTube](https://www.youtube.com/watch?v=2YoWu04axCs)
+
+[![Watch the Knowledge Base demo on YouTube](https://img.youtube.com/vi/2YoWu04axCs/hqdefault.jpg)](https://www.youtube.com/watch?v=2YoWu04axCs)
+
 ## Product preview
 
 ![Browser UI of the AI-based On-Premises Enterprise Knowledge Base showing the operator-facing knowledge workflow](docs/assets/knowledge-base-ui-screenshot.png)
