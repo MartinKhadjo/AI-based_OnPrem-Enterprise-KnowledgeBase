@@ -4,6 +4,21 @@
 
 This repository presents the architecture, operating model and engineering evidence of an AI-based enterprise knowledge base built around retrieval-augmented generation (RAG). It is intended for recruiters, engineering managers and technical interviewers who want to understand the system design without accessing private source code, prompts, credentials, customer data or deployable binaries.
 
+## Product preview
+
+![Browser UI of the AI-based On-Premises Enterprise Knowledge Base showing the operator-facing knowledge workflow](docs/assets/knowledge-base-ui-screenshot.png)
+
+## Quick links
+
+| Topic | Link |
+|---|---|
+| Demo video | [Watch the public-safe walkthrough](docs/demo/demo_video.md) |
+| Architecture | [System architecture](docs/architecture.md) |
+| User workflows | [Operator and developer workflows](docs/user-workflows.md) |
+| Deployment and operations | [Operational model](docs/deployment-and-operations.md) |
+| Security and privacy | [Public/private boundaries](docs/security-and-privacy.md) |
+| Portfolio evidence | [Engineering evidence for interviews](docs/portfolio-evidence.md) |
+
 ## What the system does
 
 The Knowledge Base transforms internal documents into searchable, evidence-based answers. Raw files are ingested, normalized, OCR-processed when needed, partitioned, chunked, embedded and indexed. Users interact through a browser UI; requests are routed through a Flask Web UI to a FastAPI backend, which works against processed artifacts and a local OpenAI-compatible LLM server.
@@ -58,6 +73,7 @@ The diagrams in `docs/assets/` are extracted from the original technical manual 
 | `ask-answer-sequence.png` | Ask-time sequence across UI, backend, chat store, memory, retrieval, reranking and LLM generation. |
 | `component-architecture.png` | Component-oriented architecture view across UI, API, ingest, retrieval, chat and LLM subsystems. |
 | `incremental-ingest-sequence.png` | Incremental refresh sequence from browser action to background worker completion. |
+| `knowledge-base-ui-screenshot.png` | Public-safe browser UI screenshot showing the operator-facing Knowledge Base workflow. |
 
 ## Technology profile
 

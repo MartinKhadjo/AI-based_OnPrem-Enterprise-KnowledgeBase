@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-07-18
+
+### Added
+- Added a public-safe Knowledge Base UI screenshot to `docs/assets/knowledge-base-ui-screenshot.png`.
+- Added a README product preview and quick-link table for demo, architecture, workflows, operations, security and portfolio evidence.
+- Added the demo video document to the repository manifest.
+- Added an explicit asset inventory for screenshots and architecture diagrams.
+
+### Changed
+- Moved the UI screenshot out of the repository root into the documentation asset folder.
+
 ## 2026-05-02
 
 ### Added

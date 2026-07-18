@@ -8,7 +8,9 @@
 ./docs/assets/ask-answer-sequence.png
 ./docs/assets/component-architecture.png
 ./docs/assets/incremental-ingest-sequence.png
+./docs/assets/knowledge-base-ui-screenshot.png
 ./docs/assets/raw-to-searchable-knowledge.png
+./docs/demo/demo_video.md
 ./docs/deployment-and-operations.md
 ./docs/deutsche-kurzbeschreibung.md
 ./docs/engineering-boundaries.md
