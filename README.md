@@ -123,6 +123,28 @@ Architecture views follow the [C4 model](https://c4model.com/); decisions use
 [Nygard-format ADRs](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions.html).
 Diagrams are Mermaid source, rendered by GitHub and diffable in review.
 
+## Documentation history
+
+Every earlier state of this documentation is tagged and published as a release,
+so the progression is readable rather than asserted:
+
+| Version | Date | What it documented |
+|---|---|---|
+| [v2.0.0](https://github.com/MartinKhadjo/AI-based_OnPrem-Enterprise-KnowledgeBase/releases/tag/v2.0.0) | 2026-08-24 | The extended system: C4 views, 12 ADRs, MVP-to-production evolution |
+| [v1.2.0](https://github.com/MartinKhadjo/AI-based_OnPrem-Enterprise-KnowledgeBase/releases/tag/v1.2.0) | 2026-07-18 | Demo video walkthrough |
+| [v1.1.0](https://github.com/MartinKhadjo/AI-based_OnPrem-Enterprise-KnowledgeBase/releases/tag/v1.1.0) | 2026-07-18 | UI preview, quick links, asset inventory |
+| [v1.0.0](https://github.com/MartinKhadjo/AI-based_OnPrem-Enterprise-KnowledgeBase/releases/tag/v1.0.0) | 2026-05-05 | Initial showcase — the system at roughly its MVP state |
+
+The jump from 1.x to 2.0.0 is the same transition documented in
+[evolution](docs/04-evolution/): 1.x described the system before hybrid
+retrieval, supervised model lifecycle, model-agnostic inference, split-node
+deployment and measured quality gates existed. Reading v1.0.0 next to v2.0.0
+shows what changed in the system — and in how it is reasoned about.
+
+These version numbers describe *this documentation*. The software's own release
+trail is in [release history](docs/04-evolution/release-history.md). Full detail
+in the [changelog](CHANGELOG.md).
+
 ## What is intentionally not included
 
 No production source code, model weights, prompts, API keys, `.env` files,

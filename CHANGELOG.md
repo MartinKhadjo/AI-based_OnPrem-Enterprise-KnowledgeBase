@@ -1,6 +1,22 @@
 # Changelog
 
-## 2026-08-24
+All notable changes to this documentation repository are recorded here. The
+format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
+versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
+applied to the documentation itself: a major version marks a restructuring or a
+new generation of the described system, a minor version adds material, a patch
+corrects it.
+
+Each version below is tagged in Git and published as a
+[GitHub release](https://github.com/MartinKhadjo/AI-based_OnPrem-Enterprise-KnowledgeBase/releases),
+so any earlier state of this documentation can be read as it stood.
+
+> **Note on versions.** These version numbers describe *this documentation*, not
+> the software it documents. The system's own release trail — 1.3.1 through
+> 1.3.12 — is documented in
+> [docs/04-evolution/release-history.md](docs/04-evolution/release-history.md).
+
+## [2.0.0] — 2026-08-24
 
 Documentation of the extended system. The repository previously described the
 system at roughly its MVP state; this release brings it to the current
@@ -26,7 +42,7 @@ architecture and adds the engineering reasoning behind it.
   and testing strategy.
 - Overview section: problem statement, system context and quality attributes
   with explicit trade-offs.
-- Eleven Mermaid diagrams rendered natively by GitHub and diffable in review,
+- Nineteen Mermaid diagrams rendered natively by GitHub and diffable in review,
   including the retrieval pipeline, the inference abstraction, both deployment
   topologies, the supervisor state machine, the index-release protocol and the
   MVP-to-extended timeline.
@@ -49,7 +65,13 @@ architecture and adds the engineering reasoning behind it.
   All figures published here are aggregates that evidence engineering depth
   without making the private implementation reproducible.
 
-## 2026-07-18
+## [1.2.0] — 2026-07-18
+
+### Added
+- Demo video: a public-safe walkthrough linked from the README and documented in
+  `docs/demo/demo_video.md`.
+
+## [1.1.0] — 2026-07-18
 
 ### Added
 - Added a public-safe Knowledge Base UI screenshot to `docs/assets/knowledge-base-ui-screenshot.png`.
@@ -60,7 +82,7 @@ architecture and adds the engineering reasoning behind it.
 ### Changed
 - Moved the UI screenshot out of the repository root into the documentation asset folder.
 
-## 2026-05-02
+## [1.0.0] — 2026-05-02
 
 ### Added
 - Professional public showcase package for the AI-based on-premises Knowledge Base.
@@ -71,3 +93,10 @@ architecture and adds the engineering reasoning behind it.
 
 ### Security
 - Explicitly documents that no source code, secrets, prompts, model weights, raw data, installers or deployable payloads are included.
+
+---
+
+[2.0.0]: https://github.com/MartinKhadjo/AI-based_OnPrem-Enterprise-KnowledgeBase/releases/tag/v2.0.0
+[1.2.0]: https://github.com/MartinKhadjo/AI-based_OnPrem-Enterprise-KnowledgeBase/releases/tag/v1.2.0
+[1.1.0]: https://github.com/MartinKhadjo/AI-based_OnPrem-Enterprise-KnowledgeBase/releases/tag/v1.1.0
+[1.0.0]: https://github.com/MartinKhadjo/AI-based_OnPrem-Enterprise-KnowledgeBase/releases/tag/v1.0.0
