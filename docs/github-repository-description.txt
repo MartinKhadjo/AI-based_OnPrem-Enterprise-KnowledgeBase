@@ -1,1 +1,28 @@
-AI-based on-premises enterprise RAG knowledge base that turns internal documents into searchable, evidence-based answers. Combines OCR, partitioning, chunking, lexical/vector indexing, hybrid retrieval, reranking, chat persistence and local LLM generation for privacy-aware knowledge access.
+Repository "About" text (short, ~350 characters)
+------------------------------------------------
+Architecture documentation for an on-premises enterprise RAG knowledge base:
+hybrid retrieval with rank fusion, cross-encoder reranking, enforced citation
+and abstention contracts, model-agnostic inference, split-node deployment and
+CI-gated quality metrics. C4 views, 12 ADRs, MVP-to-production evolution.
+Documentation only.
+
+Suggested repository topics
+---------------------------
+rag, retrieval-augmented-generation, on-premises, software-architecture,
+architecture-decision-records, c4-model, hybrid-search, reranking, llm,
+enterprise-search, system-design, documentation
+
+Longer description (portfolio page or CV link)
+----------------------------------------------
+AI-based on-premises enterprise RAG knowledge base that turns internal documents
+into searchable, evidence-based answers. Combines OCR, partitioning, chunking,
+three-channel hybrid retrieval with reciprocal rank fusion, cross-encoder
+reranking, deny-first access control, persistent chat with layered memory and
+local LLM generation behind a model-agnostic inference contract. Answers are
+cited or explicitly abstained; retrieval quality and abstention accuracy are
+measured against a fixed evaluation set and gated in CI. Deployable as a single
+node or split into an ingest server plus retriever clients using
+checksum-verified immutable index releases.
+
+This public repository documents the architecture and the engineering reasoning
+behind it. The implementation is proprietary and is not published.
