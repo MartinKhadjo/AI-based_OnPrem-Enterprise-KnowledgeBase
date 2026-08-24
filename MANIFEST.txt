@@ -31,6 +31,8 @@
 ./docs/03-decisions/0010-abstention-over-unsupported-answers.md
 ./docs/03-decisions/0011-deny-first-access-control.md
 ./docs/03-decisions/0012-measured-quality-gates.md
+./docs/03-decisions/0013-authentication-delegated-to-perimeter.md
+./docs/03-decisions/0014-administrative-surface-separated.md
 ./docs/03-decisions/README.md
 ./docs/04-evolution/README.md
 ./docs/04-evolution/baseline-mvp.md
@@ -46,6 +48,7 @@
 ./docs/06-quality/testing-strategy.md
 ./docs/07-security/README.md
 ./docs/07-security/engineering-boundaries.md
+./docs/07-security/identity-and-access.md
 ./docs/07-security/security-and-privacy.md
 ./docs/README.md
 ./docs/assets/README.md

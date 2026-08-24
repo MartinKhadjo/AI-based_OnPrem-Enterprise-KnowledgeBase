@@ -39,13 +39,14 @@ full engineering reading path.
 | Topic | Link |
 |---|---|
 | Architecture | [Container, component and pipeline views](docs/02-architecture/) |
-| Decisions | [12 Architecture Decision Records](docs/03-decisions/) |
+| Decisions | [14 Architecture Decision Records](docs/03-decisions/) |
 | Evolution | [MVP → extended system](docs/04-evolution/) |
 | Model independence | [Model-agnostic inference](docs/02-architecture/model-agnostic-inference.md) |
 | Deployment | [Single-node and split-RAG topologies](docs/02-architecture/deployment-topologies.md) |
 | Quality | [Measured, gated evaluation](docs/06-quality/evaluation-methodology.md) |
 | Operations | [Deployment and operating model](docs/05-operations/) |
-| Security | [Boundaries and access model](docs/07-security/) |
+| Identity and access | [Authentication, authorization, data permissions](docs/07-security/identity-and-access.md) |
+| Security | [Boundaries and disclosure model](docs/07-security/) |
 
 ## What the system does
 
@@ -91,7 +92,7 @@ flowchart LR
 - **System design under a hard constraint.** Confidentiality is not negotiable,
   which removes the convenient architecture and forces every component to be
   local, installable and recoverable.
-- **Engineering judgement, recorded.** Twelve ADRs state what was chosen, what
+- **Engineering judgement, recorded.** Fourteen ADRs state what was chosen, what
   was rejected, and what each choice cost — including the decisions that were
   later revised.
 - **Quality as measurement, not assertion.** A fixed evaluation set with
@@ -109,11 +110,11 @@ flowchart LR
 └── docs/
     ├── 01-overview/     problem, context, quality attributes, portfolio evidence
     ├── 02-architecture/ container · component · retrieval · inference · deployment · data · lifecycle
-    ├── 03-decisions/    12 Architecture Decision Records
+    ├── 03-decisions/    14 Architecture Decision Records
     ├── 04-evolution/    baseline MVP · extended system · capability matrix · release history
     ├── 05-operations/   deployment model · operator workflows
     ├── 06-quality/      evaluation methodology · testing strategy · performance
-    ├── 07-security/     security model · engineering boundaries
+    ├── 07-security/     identity and access · security model · engineering boundaries
     ├── assets/          diagrams and screenshots
     ├── demo/            walkthrough video
     └── source-notes/    diagram provenance
@@ -130,6 +131,7 @@ so the progression is readable rather than asserted:
 
 | Version | Date | What it documented |
 |---|---|---|
+| [v2.1.0](https://github.com/MartinKhadjo/AI-based_OnPrem-Enterprise-KnowledgeBase/releases/tag/v2.1.0) | 2026-08-24 | Identity and access: authentication, admin authorization, data permissions |
 | [v2.0.0](https://github.com/MartinKhadjo/AI-based_OnPrem-Enterprise-KnowledgeBase/releases/tag/v2.0.0) | 2026-08-24 | The extended system: C4 views, 12 ADRs, MVP-to-production evolution |
 | [v1.2.0](https://github.com/MartinKhadjo/AI-based_OnPrem-Enterprise-KnowledgeBase/releases/tag/v1.2.0) | 2026-07-18 | Demo video walkthrough |
 | [v1.1.0](https://github.com/MartinKhadjo/AI-based_OnPrem-Enterprise-KnowledgeBase/releases/tag/v1.1.0) | 2026-07-18 | UI preview, quick links, asset inventory |

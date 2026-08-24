@@ -30,13 +30,23 @@ system adopted it. See [evolution](../04-evolution/) for the full progression.
 | [0010](0010-abstention-over-unsupported-answers.md) | Abstention over unsupported answers | Accepted | Extended |
 | [0011](0011-deny-first-access-control.md) | Deny-first, fail-closed access control | Accepted | Extended |
 | [0012](0012-measured-quality-gates.md) | Measured quality gates instead of asserted quality | Accepted | Extended |
+| [0013](0013-authentication-delegated-to-perimeter.md) | Authentication delegated to the deployment perimeter | Accepted | Extended |
+| [0014](0014-administrative-surface-separated.md) | The administrative surface is separated and token-guarded | Accepted | Extended |
 
 ## How to read these
 
-For an interview or a review, the four that carry the most design weight are
+For an interview or a review, the five that carry the most design weight are
 [0004](0004-hybrid-retrieval-with-rank-fusion.md) (why retrieval is not one
 channel), [0006](0006-model-agnostic-inference-contract.md) (why the system
 outlives its model), [0010](0010-abstention-over-unsupported-answers.md) (why
-not answering is a feature) and
+not answering is a feature),
 [0012](0012-measured-quality-gates.md) (why quality claims here come with
-numbers).
+numbers) and [0013](0013-authentication-delegated-to-perimeter.md) (why the
+system deliberately implements no authentication of its own).
+
+Access control spans three records that are easiest to read together:
+[0013](0013-authentication-delegated-to-perimeter.md) establishes *who is
+calling*, [0014](0014-administrative-surface-separated.md) governs *who may
+administer*, and [0011](0011-deny-first-access-control.md) decides *what content
+they may see*. The combined picture is in
+[identity and access](../07-security/identity-and-access.md).

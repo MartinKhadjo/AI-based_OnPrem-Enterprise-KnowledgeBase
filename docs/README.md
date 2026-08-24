@@ -25,8 +25,9 @@ increment.
 3. [Retrieval pipeline](02-architecture/retrieval-pipeline.md) — the three-channel fusion and why single-channel retrieval was not enough.
 4. [Model-agnostic inference](02-architecture/model-agnostic-inference.md) — how the system stays independent of any one model or vendor.
 5. [Deployment topologies](02-architecture/deployment-topologies.md) — single-node and split-RAG.
-6. [Architecture decisions](03-decisions/) — the reasoning, in Nygard-format ADRs.
-7. [Evaluation methodology](06-quality/evaluation-methodology.md) — how quality is measured rather than asserted.
+6. [Identity and access](07-security/identity-and-access.md) — who is calling, who may administer, what they may see.
+7. [Architecture decisions](03-decisions/) — the reasoning, in Nygard-format ADRs.
+8. [Evaluation methodology](06-quality/evaluation-methodology.md) — how quality is measured rather than asserted.
 
 ## Sections
 
@@ -38,7 +39,7 @@ increment.
 | [04 Evolution](04-evolution/) | Baseline MVP, extended system, capability matrix, release history |
 | [05 Operations](05-operations/) | Deployment model, operator and developer workflows |
 | [06 Quality](06-quality/) | Testing strategy, evaluation methodology, performance and scalability |
-| [07 Security](07-security/) | Security and privacy model, engineering boundaries |
+| [07 Security](07-security/) | Identity and access model, security and privacy, engineering boundaries |
 
 ## Diagram conventions
 

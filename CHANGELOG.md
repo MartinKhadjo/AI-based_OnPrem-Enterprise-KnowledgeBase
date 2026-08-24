@@ -16,6 +16,38 @@ so any earlier state of this documentation can be read as it stood.
 > 1.3.12 — is documented in
 > [docs/04-evolution/release-history.md](docs/04-evolution/release-history.md).
 
+## [2.1.0] — 2026-08-24
+
+Identity and access. Version 2.0.0 documented content-level permissions but not
+how identity reaches the system in the first place, nor how the administrative
+surface is protected — the two questions a reviewer asks first about an
+on-premises system.
+
+### Added
+- `docs/07-security/identity-and-access.md`: the three access mechanisms kept
+  separate — authentication (who is calling), administrative authorization (who
+  may administer) and data permissions (what content they may see) — with the
+  trust boundary that makes header-asserted identity safe, the browser-facing
+  protections, and an explicit list of what the model does *not* provide.
+- [ADR 0013](docs/03-decisions/0013-authentication-delegated-to-perimeter.md):
+  authentication delegated to the deployment perimeter, with identity headers
+  honoured only from configured trusted networks and request-body identity
+  untrusted by default.
+- [ADR 0014](docs/03-decisions/0014-administrative-surface-separated.md): the
+  administrative surface separated and token-guarded, with a timing-safe
+  comparison, a role-dependent loopback exemption, and an unconfigured
+  deployment answering 503 rather than 401.
+- Two diagrams: the access decision flow across all three mechanisms, and the
+  perimeter trust boundary as a sequence.
+
+### Changed
+- Capability matrix: the security section expanded into "Identity and access"
+  with eleven mechanisms, including three deliberately marked absent — per-user
+  encryption at rest, a compliance-grade audit trail, and application-local user
+  management.
+- Component view, quality attributes and the security section index now point at
+  the identity model instead of describing access control as ACL filtering alone.
+
 ## [2.0.0] — 2026-08-24
 
 Documentation of the extended system. The repository previously described the
@@ -96,6 +128,7 @@ architecture and adds the engineering reasoning behind it.
 
 ---
 
+[2.1.0]: https://github.com/MartinKhadjo/AI-based_OnPrem-Enterprise-KnowledgeBase/releases/tag/v2.1.0
 [2.0.0]: https://github.com/MartinKhadjo/AI-based_OnPrem-Enterprise-KnowledgeBase/releases/tag/v2.0.0
 [1.2.0]: https://github.com/MartinKhadjo/AI-based_OnPrem-Enterprise-KnowledgeBase/releases/tag/v1.2.0
 [1.1.0]: https://github.com/MartinKhadjo/AI-based_OnPrem-Enterprise-KnowledgeBase/releases/tag/v1.1.0

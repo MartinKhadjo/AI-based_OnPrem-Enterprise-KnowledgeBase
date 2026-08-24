@@ -116,3 +116,14 @@ The evaluation is deny-first and fails closed: an explicit deny wins over any
 allow, and a chunk whose access metadata cannot be evaluated is excluded rather
 than included. The default for content ingested without explicit access rules is
 set at ingest time, not guessed at query time.
+
+The identity this filter evaluates against does not originate here. The
+application performs no authentication of its own: identity is asserted by the
+deployment perimeter and accepted only from configured trusted networks, which
+is what makes header-based identity safe rather than forgeable. Administrative
+endpoints are a separate surface with their own token guard, independent of
+whether a user perimeter exists at all.
+
+All three mechanisms — who is calling, who may administer, what content they may
+see — are described together in
+[identity and access](../07-security/identity-and-access.md).

@@ -15,6 +15,13 @@ vector storage. External providers are opt-in and refused over plain HTTP
 outside loopback. Access control filters retrieval results deny-first and
 fails closed: a chunk whose ACL cannot be evaluated is not returned.
 
+Identity itself comes from the deployment perimeter rather than from an
+application-local user store, and is honoured only from configured trusted
+networks — which is what makes header-asserted identity safe rather than
+forgeable. Administrative operations sit on a separate, token-guarded surface
+that does not depend on a user perimeter existing at all. See
+[identity and access](../07-security/identity-and-access.md).
+
 **Cost accepted.** No frontier-model quality. The system compensates with
 retrieval quality and honest abstention rather than model scale.
 

@@ -76,17 +76,28 @@ Legend: ● full · ◐ partial · ○ absent
 | Log rotation and bounded retention | ○ | ● | |
 | Backup with integrity verification | ○ | ● | |
 
-## Security
+## Identity and access
 
 | Capability | Baseline | Extended | Reasoning |
 |---|:---:|:---:|---|
 | On-premises operation | ● | ● | [ADR 0001](../03-decisions/0001-on-premises-only-inference.md) |
+| Per-user identity from a deployment perimeter | ○ | ● | [ADR 0013](../03-decisions/0013-authentication-delegated-to-perimeter.md) |
+| Identity headers honoured only from trusted networks | ○ | ● | [ADR 0013](../03-decisions/0013-authentication-delegated-to-perimeter.md) |
+| Request-body identity untrusted by default | ○ | ● | [ADR 0013](../03-decisions/0013-authentication-delegated-to-perimeter.md) |
+| Separated administrative surface | ○ | ● | [ADR 0014](../03-decisions/0014-administrative-surface-separated.md) |
+| Timing-safe admin token comparison | ○ | ● | [ADR 0014](../03-decisions/0014-administrative-surface-separated.md) |
+| Role-dependent loopback exemption | ○ | ● | [ADR 0014](../03-decisions/0014-administrative-surface-separated.md) |
 | Access-control filtering on retrieval | ○ | ● | [ADR 0011](../03-decisions/0011-deny-first-access-control.md) |
 | Deny-first, fail-closed evaluation | ○ | ● | [ADR 0011](../03-decisions/0011-deny-first-access-control.md) |
 | Ingest-time access defaults | ○ | ● | [ADR 0011](../03-decisions/0011-deny-first-access-control.md) |
-| Conversation ownership scoping | ○ | ● | |
-| CSRF protection on the UI | ○ | ● | |
+| Document access mirrors retrieval permissions | ○ | ● | [identity and access](../07-security/identity-and-access.md) |
+| Conversation ownership scoping | ○ | ● | [identity and access](../07-security/identity-and-access.md) |
+| Cross-origin rejection on state-changing requests | ○ | ● | [identity and access](../07-security/identity-and-access.md) |
+| Restrictive response and content-security headers | ○ | ● | [identity and access](../07-security/identity-and-access.md) |
 | Restricted permissions on configuration | ○ | ● | |
+| Per-user encryption at rest | ○ | ○ | out of scope — [identity and access](../07-security/identity-and-access.md) |
+| Compliance-grade audit trail | ○ | ○ | out of scope — [identity and access](../07-security/identity-and-access.md) |
+| Application-local user management | ○ | ○ | deliberately not built — [ADR 0013](../03-decisions/0013-authentication-delegated-to-perimeter.md) |
 
 ## Deployment
 
